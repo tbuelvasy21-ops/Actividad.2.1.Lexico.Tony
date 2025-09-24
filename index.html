@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Verificador Léxico Interactivo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Verificador Léxico Interactivo</h1>
+    <div class="item">
+      <label>1. Correo institucional</label>
+      <div class="tip">
+        Ejemplo válido: <strong>tony21@curnvirtual.edu.co</strong>, <strong>a.luisa@curn.edu.co</strong>
+      </div>
+      <div class="input-group">
+        <input type="text" id="correo" placeholder="Correo institucional">
+        <button onclick="verificarCorreo()">Verificar</button>
+      </div>
+      <span id="resCorreo" class="result"></span>
+    </div>
+    <div class="item">
+      <label>2. Número hexadecimal</label>
+      <div class="tip">
+        Ejemplo válido: <strong>#A1F</strong>, <strong>#1A2B3C</strong>
+      </div>
+      <div class="input-group">
+        <input type="text" id="hexadecimal" placeholder="#ABC o #123456">
+        <button onclick="verificarHex()">Verificar</button>
+      </div>
+      <span id="resHex" class="result"></span>
+    </div>
+    <div class="item">
+      <label>3. Número decimal entre 0,0 y 5,0</label>
+      <div class="tip">
+        Ejemplo válido: <strong>2,7</strong>, <strong>5,0</strong>
+      </div>
+      <div class="input-group">
+        <input type="text" id="decimal" placeholder="Ej: 0,1 ... 4,9 ó 5,0">
+        <button onclick="verificarDecimal()">Verificar</button>
+      </div>
+      <span id="resDecimal" class="result"></span>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
